@@ -1,0 +1,4 @@
+interface:
+  display_name: "Study Trip Preview PDF"
+  short_description: "Create magazine-style study-trip preview PDFs"
+  default_prompt: "Use $study-trip-preview-pdf to create a polished study-trip preview PDF for a place."
