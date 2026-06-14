@@ -4,7 +4,7 @@ Use this when adapting the booklet to a new place.
 
 ## First 10 Imagegen Pages
 
-1. **Cover**: place name, "游学预习材料", one memorable tagline, full-page place-specific scene.
+1. **Cover**: place name, the selected-language equivalent of "Travel Learning Material" or "游学预习材料", one memorable tagline, full-page place-specific scene.
 2. **Basic Overview**: what the place is, why it matters, 3-5 quick facts.
 3. **Map And Geography**: schematic map, region, nearby city/landform/water system, why the site is located there.
 4. **Core Mechanism**: for engineering sites, explain the system; for historical/cultural sites, explain spatial layout, ritual route, defensive logic, ecology, or production process.
@@ -25,6 +25,8 @@ Use appendix pages for content that should be accurate and readable:
 - modern work reading guide
 - paper bibliography with DOI links
 - worksheets or reflection prompts
+
+Write appendix headings, context notes, reading prompts, worksheets, and source explanations in the user-selected language. When an original literary text is in another language, retain the original when useful and provide a translation or gloss in the selected language.
 
 ## Adaptation Heuristics
 

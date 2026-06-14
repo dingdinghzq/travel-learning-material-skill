@@ -1,4 +1,4 @@
 interface:
-  display_name: "Study Trip Preview PDF"
-  short_description: "Create magazine-style study-trip preview PDFs"
-  default_prompt: "Use $study-trip-preview-pdf to create a polished study-trip preview PDF for a place."
+  display_name: "Travel Learning Material Skill"
+  short_description: "Create Chinese or English travel-learning PDF booklets"
+  default_prompt: "Use $travel-learning-material-skill to create a polished travel-learning PDF for a place. Ask whether the content should be in Chinese or English if the user has not specified."

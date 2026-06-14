@@ -1,11 +1,12 @@
 # Travel Learning Material Skill
 
-A Codex skill for creating polished Chinese study-trip preview booklets
-(`游学预习材料` / `研学预习材料`) as print-ready PDFs.
+A Codex skill for creating polished Chinese or English travel-learning and
+study-trip preview booklets (`游学预习材料` / `研学预习材料`) as print-ready PDFs.
 
 The workflow combines:
 
-- 10 image-generated A4 magazine pages with visible Chinese text
+- an explicit Chinese-or-English language choice before generation
+- 10 image-generated A4 magazine pages with visible text in that language
 - researched geographic, historical, cultural, and scientific context
 - substantial public-domain literary readings and related chapters
 - academic and official source lists
@@ -33,7 +34,7 @@ Clone the repository into your Codex skills directory:
 
 ```powershell
 git clone https://github.com/dingdinghzq/travel-learning-material-skill.git `
-  "$HOME/.codex/skills/study-trip-preview-pdf"
+  "$HOME/.codex/skills/travel-learning-material-skill"
 ```
 
 Install the PDF assembly dependencies:
@@ -49,11 +50,19 @@ Restart Codex after installation so the skill is discovered.
 Example prompts:
 
 ```text
-使用 study-trip-preview-pdf 制作九寨沟游学预习材料。
+使用 travel-learning-material-skill 制作九寨沟游学预习材料。
 ```
 
 ```text
 制作昆明的游学预习材料，重点讲一下斗南花市。
+```
+
+If the prompt does not explicitly request Chinese or English, the skill asks
+which language to use before it researches or generates the booklet.
+
+```text
+Use travel-learning-material-skill to create an English field-study preview
+booklet about Yellowstone National Park.
 ```
 
 The skill expects access to image generation, web research, and local PDF

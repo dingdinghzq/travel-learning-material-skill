@@ -1,26 +1,27 @@
 # Imagegen Prompt Reference
 
-Use one imagegen call per full page. Keep prompts compact, exact, and page-specific. The default is for imagegen to render the visible Chinese text directly inside the magazine page.
+Use one imagegen call per full page. Keep prompts compact, exact, and page-specific. Render all visible text directly inside the magazine page in the language selected by the user.
 
 ## Shared Prompt Skeleton
 
 ```text
 Use case: scientific-educational
-Asset type: full A4 portrait printable Chinese magazine page, page <N> <purpose>
+Asset type: full A4 portrait printable <LANGUAGE> magazine page, page <N> <purpose>
 Primary request: Create a polished magazine-style study-trip preview page about <PLACE>.
-Text (verbatim, exact Chinese, render directly in the image): <all visible text for this page>
+Text (verbatim, exact <LANGUAGE>, render directly in the image): <all visible text for this page>
 Scene/backdrop: <place-specific visual scene, map, people, artifacts, landscape>
-Style/medium: high-end Chinese geography/culture/travel magazine, elegant editorial layout, crisp Chinese typography, print-ready.
+Style/medium: high-end geography/culture/travel magazine, elegant editorial layout, crisp <LANGUAGE> typography, print-ready.
 Composition/framing: A4 portrait, safe margins, clear hierarchy, integrated title, captions, labels, and cards, <page-specific layout>.
 Color palette: ivory paper, place-appropriate accent colors, ink black, subtle gold/teal/earth tones.
-Constraints: include the quoted Chinese text directly in the image; all Chinese text must be exactly as quoted; no extra fake text; avoid watermark, logo, QR code, and fake signage unless the page purpose explicitly requires them; high readability for printing.
+Constraints: include the quoted <LANGUAGE> text directly in the image; all text must be exactly as quoted; no extra fake text; avoid watermark, logo, QR code, and fake signage unless the page purpose explicitly requires them; high readability for printing.
 ```
 
 ## Prompt Notes
 
 - Keep text short enough for imagegen. Move dense explanations to appendix pages.
 - Do not ask for "no text", "blank text areas", or text-free backgrounds by default. Use those constraints only when the user explicitly wants manual/local typesetting after image generation.
-- If a generated page has mostly correct, readable Chinese text, preserve it as a unified image. Use local overlays only for critical corrections, unreadable text, or factual mistakes.
+- If a generated page has mostly correct, readable text in the selected language, preserve it as a unified image. Use local overlays only for critical corrections, unreadable text, or factual mistakes.
+- Do not mix Chinese and English interface text unless the page plan explicitly calls for bilingual labels. Original-language literary titles or inscriptions may be retained with a concise translation.
 - Ask for "schematic map" when geographic accuracy is approximate.
 - For academic pages, include paper titles but avoid fake DOI strings unless verified separately.
 - Use "no fake book covers" for literature pages.
